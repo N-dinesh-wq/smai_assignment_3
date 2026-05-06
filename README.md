@@ -1,4 +1,4 @@
-# 🛣️ T5.5 — Lane-Line Detector using OpenCV and Hough Transform
+# 🛣️Lane-Line Detector using OpenCV and Hough Transform
 
 ## Statistical Methods in AI — Assignment 3  
 IIIT Hyderabad (2025–26)
